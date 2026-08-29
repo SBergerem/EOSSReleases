@@ -16,10 +16,14 @@ canonical modpack assets are published together:
 - `eoss-release-manifest.json`
 
 The manifest and lock are authenticated with the independent
-`eoss-testing-v1` Ed25519 key in [`keys/`](keys/). Official EOSS installers
+`eoss-testing-v2` Ed25519 key in [`keys/`](keys/). Official EOSS installers
 verify that signature and then verify the exact size and SHA-256 of every
 download before using it. The manifest is uploaded last so a tester never sees
 metadata that points at an incomplete asset set.
+
+`eoss-testing-v1` is retained only as public rotation history and is no longer
+accepted by current testing installers. The stable `eoss-release-v1` key was
+not changed by this testing-only rotation.
 
 The testing channel is deliberately mutable. Versioned package files are kept
 for traceability; stable releases will use separate versioned, immutable tags.

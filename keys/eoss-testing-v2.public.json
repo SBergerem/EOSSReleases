@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "key_id": "eoss-testing-v2",
+  "algorithm": "ed25519",
+  "public_key_hex": "b1699f3a5e6e2c658173f201d41867e42781017e135fedf3fe03436af7e5ad8c"
+}
