@@ -12,7 +12,9 @@ permission, source identifier, exact size, and SHA-256.
 The package deliberately excludes development workspaces, worlds, historical
 ATM/FTB migration content, private signing material, and assets whose public
 publication rights have not been confirmed. In particular, the unconfirmed
-Highwind Harbor generated music track is not part of the public tester package.
+Highwind Harbor generated music track and the private development build's menu
+track are not part of the public tester package. Their runtime registrations are
+removed from the public copy as well.
 
 Anonymous availability is a technical requirement of the EOSS installer. It
 does not waive copyright, trademark, licence, or redistribution conditions.
