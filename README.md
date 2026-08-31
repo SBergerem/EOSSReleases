@@ -10,10 +10,14 @@ signing material, development worlds, or build workspace.
 The prerelease named `testing` is the current rolling tester channel. Its four
 canonical modpack assets are published together:
 
-- `EOSS-Prism-Import-<version>.zip`
+- `EOSS-Platform-Reference-<version>.zip`
 - the adjacent `.sha256` file
 - `eoss-release-lock.json`
 - `eoss-release-manifest.json`
+
+The platform-reference package is launcher-neutral: the EOSS installer can
+materialize it into a standalone game directory, an existing Prism profile or
+an optional managed Prism instance. Prism is supported, but is not required.
 
 The manifest and lock are authenticated with the independent
 `eoss-testing-v2` Ed25519 key in [`keys/`](keys/). Official EOSS installers

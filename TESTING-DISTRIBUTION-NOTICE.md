@@ -3,15 +3,16 @@
 The rolling `testing` release is a free-of-charge, prerelease build for invited
 testers of Echoes of the Shattered Sky.
 
-The Prism import package contains EOSS-owned configuration, scripts and assets,
-official CurseForge project/file references, and only the small set of bundled
-components enumerated in its internal `EOSS-LICENSES/PACKAGE_CONTENTS.json`.
+The launcher-neutral platform-reference package contains EOSS-owned
+configuration, scripts and assets, official CurseForge project/file references,
+and only the small set of bundled components enumerated in its internal
+`EOSS-LICENSES/PACKAGE_CONTENTS.json`.
 Every bundled component is accompanied by its applicable licence or testing
 permission, source identifier, exact size, and SHA-256.
 
 The package deliberately excludes development workspaces, worlds, historical
 ATM/FTB migration content, private signing material, and assets whose public
-publication rights have not been confirmed. The 0.51.2 testing package includes
+publication rights have not been confirmed. The 0.52.0 testing package includes
 the EOSS music track exported by the project owner through Suno during a paid
 Premium subscription and the seven effects the owner supplied as CC0. Their
 exact provenance and hashes are recorded in the package's internal
