@@ -12,7 +12,7 @@ permission, source identifier, exact size, and SHA-256.
 
 The package deliberately excludes development workspaces, worlds, historical
 ATM/FTB migration content, private signing material, and assets whose public
-publication rights have not been confirmed. The 0.52.0 testing package includes
+publication rights have not been confirmed. The current testing package includes
 the EOSS music track exported by the project owner through Suno during a paid
 Premium subscription and the seven effects the owner supplied as CC0. Their
 exact provenance and hashes are recorded in the package's internal
